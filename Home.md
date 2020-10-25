@@ -21,3 +21,4 @@
    * The most basic usage is pointing `dsl-compile` at a python file. e.g. `dsl-compile --py make_pipeline.py --output make_pipeline.tar.gz`
    * The `tar.gz` file can then be uploaded as a Kubeflow pipeline on the Kubeflow server
 * Once-off or recurrent runs of pipelines can be created on the Kubeflow server.
+* Jupyter notebooks can be used as an alternative method to construct pipelines end-to-end on an experimental basis.
