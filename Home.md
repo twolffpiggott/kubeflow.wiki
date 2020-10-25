@@ -18,4 +18,4 @@
    * Set up a Python 3.7* `venv`
    * `pip install kfp --upgrade`
    * The `dsl-compile` command should now be available through the CLI while the `venv` is activated
-   * The most basic usage is pointing `dsl-compile` at a python file. e.g. `dsl-compile --py make_pipeline.py`
+   * The most basic usage is pointing `dsl-compile` at a python file. e.g. `dsl-compile --py make_pipeline.py --output make_pipeline.tar.gz`
