@@ -13,5 +13,9 @@
 * The [Kubeflow pipelines SDK](https://www.kubeflow.org/docs/pipelines/sdk/sdk-overview/) contains the [kfp.dsl](https://kubeflow-pipelines.readthedocs.io/en/latest/source/kfp.dsl.html) domain-specific language (DSL) module, that is used to define and interact with pipelines and components.
 * Pipelines can be defined as functions decorated with `dsl.pipeline`.
    * Pipelines defined in this way can then be compiled via `kfp.compiler.Compiler` and rendered to a YAML manifest
-
-
+* When uploading a pipeline on a Kubeflow server, python files are not accepted. The Kubeflow DSL compiler needs to be used to convert from the python script to the appropriate format.
+   * This can be done via the CLI
+   * Set up a Python 3.7* `venv`
+   * `pip install kfp --upgrade`
+   * The `dsl-compile` command should now be available through the CLI while the `venv` is activated
+   * The most basic usage is pointing `dsl-compile` at a python file. e.g. `dsl-compile --py make_pipeline.py`
