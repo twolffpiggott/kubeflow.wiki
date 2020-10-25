@@ -19,3 +19,5 @@
    * `pip install kfp --upgrade`
    * The `dsl-compile` command should now be available through the CLI while the `venv` is activated
    * The most basic usage is pointing `dsl-compile` at a python file. e.g. `dsl-compile --py make_pipeline.py --output make_pipeline.tar.gz`
+   * The `tar.gz` file can then be uploaded as a Kubeflow pipeline on the Kubeflow server
+* Once-off or recurrent runs of pipelines can be created on the Kubeflow server.
